@@ -1,6 +1,6 @@
-# Old Boys Association Mangowal Gharbi – Welfare website
+# Old Student Association Mangowal Gharbi – Welfare website
 
-A single-page, mobile-friendly static website for the Old Boys Association Mangowal Gharbi.
+A single-page, mobile-friendly static website for the Old Student Association Mangowal Gharbi.
 
 - `index.html` – the whole page (HTML, CSS and a little JavaScript)
 - `badge.png` – association badge
