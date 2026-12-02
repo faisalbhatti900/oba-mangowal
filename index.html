@@ -409,7 +409,7 @@ input.addEventListener('input',function(){var n=Math.floor(+input.value)||0;if(i
 setAmt(1000,false);
 var cb=document.getElementById('copy-btn');cb.addEventListener('click',function(){try{navigator.clipboard.writeText('03006234998')}catch(e){}cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy number'},1800)});
 var els=[].slice.call(document.querySelectorAll('[data-count]'));
-function run(el){var end=+el.dataset.count,t0=performance.now();(function f(now){var t=Math.min(1,(now-t0)/1800),e=1-Math.pow(1-t,3),x=Math.round(end*e);el.textContent=el.dataset.fmt==='c'?fmt(x):x;if(t<1)requestAnimationFrame(f)})(t0)}
+function run(el){var end=+el.dataset.count,t0=performance.now();(function f(now){var t=Math.max(0,Math.min(1,(now-t0)/1800)),e=1-Math.pow(1-t,3),x=Math.round(end*e);el.textContent=el.dataset.fmt==='c'?fmt(x):x;if(t<1)requestAnimationFrame(f)})(t0)}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target)}})});els.forEach(function(el){io.observe(el)})}
 })();
 </script>
