@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#FFFDF7" stroke="#1F6B3A" stroke-width="6"/><circle cx="100" cy="100" r="84" fill="none" stroke="#D9762B" stroke-width="2" stroke-dasharray="3 5"/><g font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-weight="700" fill="#1F6B3A" text-anchor="middle"><text x="100" y="66" font-size="21">Old Student</text><text x="100" y="94" font-size="21">Association</text><text x="100" y="124" font-size="22" fill="#B5561A">Mangowal</text><text x="100" y="152" font-size="22" fill="#B5561A">Gharbi</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240">
+  <path d="M110 8 L198 36 V114 C198 174 160 210 110 230 C60 210 22 174 22 114 V36 Z" fill="#1F6B3A" stroke="#D9762B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M110 22 L184 46 V114 C184 164 152 196 110 214 C68 196 36 164 36 114 V46 Z" fill="none" stroke="#FFD8A8" stroke-width="1.6" stroke-linejoin="round"/>
+  <g transform="translate(110 64) scale(0.92)">
+    <path d="M0 6s-14-8-14-17.5a7 7 0 0 1 14-3.5 7 7 0 0 1 14 3.5c0 9.5-14 17.5-14 17.5z" fill="#D9762B" stroke="#FFF7E6" stroke-width="1.8"/>
+    <g fill="#FFF7E6" stroke="#1F6B3A" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M2 10 C14 10 25 5 32 -4 C35 -8 41 -7 41 -2 C41 2 38 6 35 10 C28 19 17 25 2 25 Z"/>
+      <path d="M2 10 C14 10 25 5 32 -4 C35 -8 41 -7 41 -2 C41 2 38 6 35 10 C28 19 17 25 2 25 Z" transform="scale(-1 1)"/>
+    </g>
+    <path d="M28 6l5 3M-28 6l-5 3" stroke="#1F6B3A" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="110" y="144" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="62" letter-spacing="2" fill="#FFF7E6">OSA</text>
+  <path d="M8 156 H212 L202 170 L212 184 H8 L18 170 Z" fill="#D9762B"/>
+  <path d="M8 184 L22 192 V184 Z M212 184 L198 192 V184 Z" fill="#9A4A16"/>
+  <text x="110" y="176" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#FFFFFF">MANGOWAL</text>
+  <path d="M110 194l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#FFD8A8"/>
+</svg>
